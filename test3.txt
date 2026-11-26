@@ -1,3 +1,0 @@
-Test 3 file created for practice 
-
-i am modifying this test3.txt file
